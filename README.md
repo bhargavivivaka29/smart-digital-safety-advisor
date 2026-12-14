@@ -74,3 +74,46 @@ https://github.com/bhargavivivaka29/smart-digital-safety-advisor
 **Bhargavi Vivaka**
 
 CSE (Data Science) Student
+
+## Getting Started
+
+Follow these steps to run the project locally.
+
+### Prerequisites
+- Python 3.x
+- Git
+- A code editor (VS Code recommended)
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/bhargavivivaka29/smart-digital-safety-advisor.git
+```
+
+2. Open the project folder:
+
+```bash
+cd smart-digital-safety-advisor
+```
+
+3. Install dependencies if a `requirements.txt` file is provided:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Run the application using the appropriate Python entry-point file.
+
+### Features
+- Identifies common online risk indicators.
+- Evaluates suspicious messages and links.
+- Calculates a risk score.
+- Provides digital safety recommendations.
+
+### Technologies Used
+Python, HTML, CSS, JavaScript
+
+### Purpose
+This project aims to promote digital awareness by helping users recognize common online risks.
