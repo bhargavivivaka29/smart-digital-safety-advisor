@@ -1,119 +1,117 @@
 # 🛡️ Smart Digital Safety Advisor
 
-A rule-based digital safety web application designed to help users identify common online risk indicators before clicking links, responding to messages, or sharing sensitive information.
-
-## 📌 Project Overview
-
-The Smart Digital Safety Advisor evaluates common digital safety indicators such as unknown senders, urgent messages, suspicious links, OTP/password requests, and unrealistic offers.
-
-The application assigns different risk weights to each indicator and calculates an overall risk score from **0 to 100**.
-
-Based on the score, the system classifies the situation as:
-
-* 🟢 Low Risk
-* 🟡 Medium Risk
-* 🔴 High Risk
-
-## ✨ Features
-
-* Message and link input
-* Five rule-based security checks
-* Weighted risk scoring
-* Risk level classification
-* Risk score breakdown
-* Keyword-based warning analysis
-* Safety recommendations
-* Interactive progress indicators
-* New assessment/reset option
-* Responsive web interface
-
-## ⚙️ Technologies Used
-
-* **Python** — rule-based scoring logic and project prototype
-* **HTML** — webpage structure
-* **CSS** — user interface and responsive design
-* **JavaScript** — interactive analysis, calculations and result display
-* **GitHub Pages** — project deployment
-
-## 🧠 Risk Scoring
-
-| Risk Indicator         | Maximum Score |
-| ---------------------- | ------------: |
-| Unknown Sender         |            15 |
-| Urgent Message         |            15 |
-| Suspicious Link        |            25 |
-| OTP / Password Request |            30 |
-| Unrealistic Offer      |            15 |
-| **Total**              |       **100** |
-
-The final score is calculated using predefined rules and weights.
-
-## 🔄 How It Works
-
-1. The user enters a message or link.
-2. The user answers five security questions.
-3. Each `Yes` answer activates its corresponding risk weight.
-4. The system calculates the total risk score.
-5. The score is classified into Low, Medium, or High Risk.
-6. The application displays the risk breakdown and recommended safety action.
-
-## 🎯 Purpose
-
-The purpose of this project is to demonstrate how simple rule-based logic can be used to create an interactive digital safety assessment tool and improve awareness of common online security risks.
-
-## ⚠️ Disclaimer
-
-This project is an educational rule-based assessment tool. It is not a guaranteed scam detector and should not replace professional cybersecurity tools or official verification.
+A rule-based web application designed to help users identify common digital safety risks in suspicious messages and links before clicking, replying, or sharing sensitive information.
 
 ## 🌐 Live Demo
 
-https://github.com/bhargavivivaka29/smart-digital-safety-advisor
+[Open Smart Digital Safety Advisor](https://bhargavivivaka29.github.io/smart-digital-safety-advisor/)
 
-## 👩‍💻 Author
+## 📌 Project Overview
 
-**Bhargavi Vivaka**
+Online scams and suspicious messages often use urgency, unknown senders, misleading offers, and requests for sensitive information.
 
-CSE (Data Science) Student
+Smart Digital Safety Advisor analyzes common warning signs using keyword-based checks and user-selected security factors. It generates a risk score and provides safety recommendations to encourage safer digital habits.
 
-## Getting Started
+## ✨ Key Features
 
-Follow these steps to run the project locally.
+- **Message Analysis:** Enter a message or suspicious text for analysis.
+- **Unknown Sender Detection:** Identify messages from unfamiliar senders.
+- **Urgency Detection:** Check for pressure or fear-based messaging.
+- **Suspicious Link Assessment:** Evaluate potential link-related warning signs.
+- **Sensitive Information Detection:** Identify OTP and password requests.
+- **Unrealistic Offer Detection:** Flag suspicious prizes and offers.
+- **Risk Score:** Generate a score out of 100.
+- **Risk Breakdown:** Display individual risk-factor scores.
+- **Safety Recommendations:** Provide guidance based on the assessment.
+- **Reset Assessment:** Clear the previous assessment and start again.
 
-### Prerequisites
-- Python 3.x
-- Git
-- A code editor (VS Code recommended)
+## ⚙️ Risk Assessment Model
 
-### Installation
+The application evaluates five risk factors:
 
-1. Clone the repository:
+| Risk Factor | Maximum Weight |
+|---|---:|
+| Unknown Sender | 15 |
+| Urgent Message | 15 |
+| Suspicious Link | 25 |
+| OTP / Password Request | 30 |
+| Unrealistic Offer | 15 |
+| **Total** | **100** |
+
+The assessment combines message-based checks and user-selected security responses.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Git and GitHub
+- GitHub Pages
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/bhargavivivaka29/smart-digital-safety-advisor.git
 ```
 
-2. Open the project folder:
+### 2. Open the project folder
 
 ```bash
 cd smart-digital-safety-advisor
 ```
 
-3. Install dependencies if a `requirements.txt` file is provided:
+### 3. Run the application
 
-```bash
-pip install -r requirements.txt
-```
+Open `index.html` in your web browser.
 
-4. Run the application using the appropriate Python entry-point file.
+No additional installation is required for the static web application.
 
-### Features
-- Identifies common online risk indicators.
-- Evaluates suspicious messages and links.
-- Calculates a risk score.
-- Provides digital safety recommendations.
+## 🧪 Testing
 
-### Technologies Used
-Python, HTML, CSS, JavaScript
+The following basic functionality checks were performed:
 
-### Purpose
-This project aims to promote digital awareness by helping users recognize common online risks.
+- Message analysis and risk score generation.
+- Security question selection.
+- Risk score updates after selecting responses.
+- Risk breakdown display.
+- New assessment reset.
+- Resetting all security responses to No.
+- Resetting the risk score to zero.
+
+## 🔒 Limitations
+
+- This application uses rule-based checks and is not an AI-powered threat detection system.
+- It cannot guarantee that a message or website is safe.
+- Some sophisticated scams may not be detected.
+- Users should independently verify suspicious messages through official sources.
+- The risk score is an awareness indicator, not a formal security certification.
+
+## 🎯 Project Objectives
+
+- Promote digital safety awareness.
+- Help users recognize common online scam indicators.
+- Encourage careful handling of suspicious messages.
+- Demonstrate practical implementation of rule-based risk assessment.
+
+## 🔮 Future Enhancements
+
+- Expand suspicious keyword detection.
+- Improve URL pattern analysis.
+- Add more test cases and automated testing.
+- Improve accessibility and responsive design.
+- Add multilingual safety recommendations.
+
+## 👩‍💻 Author
+
+**Bhargavi Vivaka**
+
+B.Tech – Computer Science and Engineering (Data Science)
+
+- GitHub: [bhargavivivaka29](https://github.com/bhargavivivaka29)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/bhargavivivaka29/)
+
+---
+
+*Stay Safe • Stay Alert • Think Before You Click*
