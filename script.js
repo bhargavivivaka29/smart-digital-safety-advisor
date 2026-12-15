@@ -17,6 +17,15 @@ const weights = {
 
 function analyzeSafety() {
 
+    const message = document.getElementById("messageInput").value.trim();
+const link = document.getElementById("linkInput").value.trim();
+
+if (message === "" && link === "") {
+    alert("Please enter a message or link before analyzing.");
+    document.getElementById("messageInput").focus();
+    return;
+}
+
     // Get values from the five questions
 
     const sender =
